@@ -1,0 +1,180 @@
+.login-body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar {
+    min-height: calc(100vh - 56px);
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+    color: #333;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+}
+
+.btn {
+    border-radius: 0.375rem;
+}
+
+.form-control, .form-select {
+    border-radius: 0.375rem;
+}
+
+.alert {
+    border-radius: 0.375rem;
+    border: none;
+}
+
+.badge {
+    font-size: 0.75em;
+}
+/* สไตล์สำหรับหน้า search */
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.075);
+}
+
+.badge {
+    font-size: 0.75em;
+}
+
+.btn-group-sm > .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+}
+
+/* สไตล์สำหรับตารางผลลัพธ์ */
+#searchResultsTable th {
+    border-top: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* สไตล์สำหรับการแจ้งเตือนงานเลยกำหนด */
+.table-warning {
+    background-color: #fff3cd !important;
+}
+
+/* สไตล์สำหรับสถิติ */
+.border.rounded.p-2 {
+    transition: all 0.3s ease;
+}
+
+.border.rounded.p-2:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* สไตล์สำหรับปุ่มวันที่ */
+#date_search_container .btn-outline-secondary {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+}
+
+/* สไตล์สำหรับฟอร์มค้นหา */
+#search_term_container,
+#date_search_container {
+    transition: all 0.3s ease;
+}
+
+/* สไตล์สำหรับการ์ดผลลัพธ์ */
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+/* สไตล์สำหรับหน้าจัดการผู้ใช้ */
+.table-responsive {
+    border-radius: 0.375rem;
+}
+
+.btn-group-sm > .btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+}
+
+/* สไตล์สำหรับการ์ดสถิติ */
+.card.text-white .card-body {
+    padding: 1rem;
+}
+
+.card.text-white h4 {
+    margin-bottom: 0.5rem;
+}
+
+.card.text-white small {
+    opacity: 0.9;
+}
+
+/* สไตล์สำหรับ modal */
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+/* สไตล์สำหรับฟอร์ม */
+.form-text {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+/* สไตล์สำหรับ badge */
+.badge {
+    font-size: 0.7em;
+    padding: 0.35em 0.65em;
+}
+
+/* สไตล์สำหรับปุ่ม disabled */
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+/* เพิ่มใน assets/css/style.css */
+.shop-name {
+    font-family: 'Arial', sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 0.5rem;
+}
+
+.shop-tagline {
+    font-size: 1rem;
+    color: #7f8c8d;
+    margin-bottom: 1.5rem;
+}
+
+.login-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.system-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0;
+}
